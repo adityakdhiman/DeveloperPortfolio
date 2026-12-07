@@ -1,0 +1,9 @@
+Q1 - Step 2: Binary Number Conversion
+
+1. Decimal to Binary
+Decimal Number: 75
+Binary Equivalent: 1001011
+
+2. Binary to Decimal
+Binary Number: 110101
+Decimal Equivalent: 53
